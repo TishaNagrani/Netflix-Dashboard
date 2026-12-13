@@ -1,6 +1,6 @@
 # Netflix-Dashboard
 Netflix Content Analysis Dashboard using Power BI
-# Netflix Content Analysis Dashboard
+
 
 ## Project Overview
 This project presents a Netflix content analysis dashboard developed using Microsoft Power BI.
